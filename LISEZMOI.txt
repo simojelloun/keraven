@@ -1,0 +1,31 @@
+LE PHARE DE KER-AVEN : application installable
+===============================================
+
+Ce dossier contient le jeu sous forme d'application web installable :
+plein écran, icône sur l'écran d'accueil, fonctionnement sans Internet
+après la première ouverture, sauvegarde automatique de la partie.
+
+1. METTRE L'APPLICATION EN LIGNE (une seule fois, gratuit)
+   Le téléphone doit pouvoir l'ouvrir depuis une adresse https.
+   Le plus simple : Netlify Drop
+   - Sur un ordinateur, ouvrez https://app.netlify.com/drop
+   - Glissez-y le dossier « ker-aven » entier (pas le .zip)
+   - Netlify donne une adresse du type https://xxxx.netlify.app
+   Autres possibilités : GitHub Pages, Vercel, ou l'hébergement de l'école.
+
+2. INSTALLER SUR LE TÉLÉPHONE
+   Android (Chrome) : ouvrez l'adresse, puis menu ⋮ > « Installer l'application »
+                      (ou « Ajouter à l'écran d'accueil »).
+   iPhone (Safari)  : ouvrez l'adresse, puis bouton Partager > « Sur l'écran d'accueil ».
+   L'icône du phare apparaît ; l'application s'ouvre en plein écran.
+
+3. EN FAIRE UN FICHIER APK / PLAY STORE (facultatif)
+   Une fois l'application en ligne, ouvrez https://www.pwabuilder.com,
+   collez l'adresse, puis « Package for stores » > Android.
+   Vous obtenez un APK à installer directement, ou un paquet pour le Google Play
+   (compte développeur Google payant nécessaire pour publier).
+
+MISE À JOUR
+   Après une modification, changez "ker-aven-v1" en "ker-aven-v2" dans sw.js,
+   puis remettez le dossier en ligne : les téléphones se mettront à jour
+   à l'ouverture suivante.
